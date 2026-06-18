@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dept-001",
+    "name": "San Francisco Fire Department",
+    "state": "CA",
+    "contractTier": "state"
+  },
+  {
+    "id": "dept-002",
+    "name": "FDNY Battalion 12",
+    "state": "NY",
+    "contractTier": "federal"
+  },
+  {
+    "id": "dept-003",
+    "name": "Austin Fire Department",
+    "state": "TX",
+    "contractTier": "municipal"
+  }
+]

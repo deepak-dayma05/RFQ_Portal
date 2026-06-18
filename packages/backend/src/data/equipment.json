@@ -1,0 +1,10 @@
+[
+  { "sku": "HOSE-300-1.5",  "name": "300ft 1.5\" Attack Hose",           "category": "hoses",               "basePrice": 349.00, "description": "Premium 300ft attack hose with 1.5\" diameter, ideal for first-line attack." },
+  { "sku": "HOSE-100-2.5",  "name": "100ft 2.5\" Supply Hose",           "category": "hoses",               "basePrice": 189.00, "description": "Heavy-duty 100ft supply hose with 2.5\" diameter for high-volume water supply." },
+  { "sku": "NOZ-FOG-TFT",   "name": "TFT Combination Fog Nozzle",        "category": "nozzles",             "basePrice": 412.00, "description": "Versatile combination fog nozzle with adjustable pattern from straight stream to wide fog." },
+  { "sku": "NOZ-SHUT-BRS",  "name": "Brass Shutoff Nozzle",              "category": "nozzles",             "basePrice": 99.50,  "description": "Durable brass shutoff nozzle with ergonomic grip and reliable flow control." },
+  { "sku": "GEAR-COAT-PBI", "name": "PBI Gold Turnout Coat",             "category": "protective_gear",     "basePrice": 1249.00, "description": "NFPA 1971-compliant PBI Gold turnout coat with thermal liner and moisture barrier." },
+  { "sku": "GEAR-PANT-PBI", "name": "PBI Gold Turnout Pants",            "category": "protective_gear",     "basePrice": 899.00,  "description": "NFPA 1971-compliant PBI Gold turnout pants with reinforced knees and suspenders." },
+  { "sku": "GEAR-HELM-F1",  "name": "F1 XF Composite Helmet",            "category": "protective_gear",     "basePrice": 329.00,  "description": "Lightweight composite fire helmet with integrated face shield and NFPA 1971 rating." },
+  { "sku": "SCBA-AIR-4500", "name": "4500 PSI SCBA Self-Contained Pack", "category": "breathing_apparatus", "basePrice": 2850.00, "description": "NIOSH-approved self-contained breathing apparatus with 4500 PSI carbon fiber cylinder, 45-minute rated." }
+]

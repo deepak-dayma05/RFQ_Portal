@@ -1,0 +1,258 @@
+[
+  {
+    "id": "rfq-30737d08-6a3d-4ae5-a5cd-f14c16329a81",
+    "departmentId": "dept-002",
+    "departmentName": "FDNY Battalion 12",
+    "departmentState": "NY",
+    "contactName": "Deepak Dayma",
+    "lineItems": [
+      {
+        "sku": "HOSE-100-2.5",
+        "name": "100ft 2.5\" Supply Hose",
+        "category": "hoses",
+        "qty": 1,
+        "unitBasePrice": 189,
+        "lineSubtotal": 189
+      },
+      {
+        "sku": "NOZ-SHUT-BRS",
+        "name": "Brass Shutoff Nozzle",
+        "category": "nozzles",
+        "qty": 1,
+        "unitBasePrice": 98.5,
+        "lineSubtotal": 98.5
+      },
+      {
+        "sku": "SCBA-AIR-4500",
+        "name": "4500 PSI SCBA Self-Contained Pack",
+        "category": "breathing_apparatus",
+        "qty": 1,
+        "unitBasePrice": 2850,
+        "lineSubtotal": 2850
+      }
+    ],
+    "pricing": {
+      "lineSubtotal": 3137.5,
+      "contractDiscountRate": 0.18,
+      "contractDiscountAmount": 564.75,
+      "subtotalAfterContractDiscount": 2572.75,
+      "bundleDiscountEligible": true,
+      "bundleDiscountRate": 0.04,
+      "bundleDiscountAmount": 102.91,
+      "subtotalAfterAllDiscounts": 2469.84,
+      "surchargeRate": 0.08,
+      "surchargeAmount": 197.59,
+      "finalTotal": 2667.43
+    },
+    "createdAt": "2026-06-12T19:01:45.256Z",
+    "expiresAt": "2026-06-15T19:01:45.256Z"
+  },
+  {
+    "id": "rfq-1b79715f-13e0-4bd3-9476-5257d05b15be",
+    "departmentId": "dept-002",
+    "departmentName": "FDNY Battalion 12",
+    "departmentState": "NY",
+    "contactName": "Jake",
+    "lineItems": [
+      {
+        "sku": "HOSE-100-2.5",
+        "name": "100ft 2.5\" Supply Hose",
+        "category": "hoses",
+        "qty": 5,
+        "unitBasePrice": 189,
+        "lineSubtotal": 945
+      },
+      {
+        "sku": "NOZ-FOG-TFT",
+        "name": "TFT Combination Fog Nozzle",
+        "category": "nozzles",
+        "qty": 2,
+        "unitBasePrice": 412,
+        "lineSubtotal": 824
+      },
+      {
+        "sku": "NOZ-SHUT-BRS",
+        "name": "Brass Shutoff Nozzle",
+        "category": "nozzles",
+        "qty": 3,
+        "unitBasePrice": 99.5,
+        "lineSubtotal": 298.5
+      },
+      {
+        "sku": "GEAR-COAT-PBI",
+        "name": "PBI Gold Turnout Coat",
+        "category": "protective_gear",
+        "qty": 2,
+        "unitBasePrice": 1249,
+        "lineSubtotal": 2498
+      }
+    ],
+    "pricing": {
+      "lineSubtotal": 4565.5,
+      "contractDiscountRate": 0.18,
+      "contractDiscountAmount": 821.79,
+      "subtotalAfterContractDiscount": 3743.71,
+      "bundleDiscountEligible": true,
+      "bundleDiscountRate": 0.04,
+      "bundleDiscountAmount": 149.75,
+      "subtotalAfterAllDiscounts": 3593.96,
+      "surchargeRate": 0.08,
+      "surchargeAmount": 287.52,
+      "finalTotal": 3881.48
+    },
+    "createdAt": "2026-06-17T19:30:04.584Z",
+    "expiresAt": "2026-07-17T19:30:04.584Z"
+  },
+  {
+    "id": "rfq-7da3d29a-dff0-4c92-8661-887a46251352",
+    "departmentId": "dept-002",
+    "departmentName": "FDNY Battalion 12",
+    "departmentState": "NY",
+    "contactName": "Amy",
+    "lineItems": [
+      {
+        "sku": "NOZ-SHUT-BRS",
+        "name": "Brass Shutoff Nozzle",
+        "category": "nozzles",
+        "qty": 1,
+        "unitBasePrice": 99.5,
+        "lineSubtotal": 99.5
+      },
+      {
+        "sku": "GEAR-COAT-PBI",
+        "name": "PBI Gold Turnout Coat",
+        "category": "protective_gear",
+        "qty": 1,
+        "unitBasePrice": 1249,
+        "lineSubtotal": 1249
+      },
+      {
+        "sku": "NOZ-FOG-TFT",
+        "name": "TFT Combination Fog Nozzle",
+        "category": "nozzles",
+        "qty": 1,
+        "unitBasePrice": 412,
+        "lineSubtotal": 412
+      }
+    ],
+    "pricing": {
+      "lineSubtotal": 1760.5,
+      "contractDiscountRate": 0.18,
+      "contractDiscountAmount": 316.89,
+      "subtotalAfterContractDiscount": 1443.61,
+      "bundleDiscountEligible": false,
+      "bundleDiscountRate": 0,
+      "bundleDiscountAmount": 0,
+      "subtotalAfterAllDiscounts": 1443.61,
+      "surchargeRate": 0.08,
+      "surchargeAmount": 115.49,
+      "finalTotal": 1559.1
+    },
+    "createdAt": "2026-06-17T19:33:59.066Z",
+    "expiresAt": "2026-07-17T19:33:59.066Z"
+  },
+  {
+    "id": "rfq-6f78fb94-f4ad-4b63-8679-e64db1844cd1",
+    "departmentId": "dept-002",
+    "departmentName": "FDNY Battalion 12",
+    "departmentState": "NY",
+    "contactName": "deepak",
+    "lineItems": [
+      {
+        "sku": "HOSE-300-1.5",
+        "name": "300ft 1.5\" Attack Hose",
+        "category": "hoses",
+        "qty": 2,
+        "unitBasePrice": 349,
+        "lineSubtotal": 698
+      },
+      {
+        "sku": "HOSE-100-2.5",
+        "name": "100ft 2.5\" Supply Hose",
+        "category": "hoses",
+        "qty": 30,
+        "unitBasePrice": 189,
+        "lineSubtotal": 5670
+      },
+      {
+        "sku": "NOZ-FOG-TFT",
+        "name": "TFT Combination Fog Nozzle",
+        "category": "nozzles",
+        "qty": 1,
+        "unitBasePrice": 412,
+        "lineSubtotal": 412
+      },
+      {
+        "sku": "SCBA-AIR-4500",
+        "name": "4500 PSI SCBA Self-Contained Pack",
+        "category": "breathing_apparatus",
+        "qty": 1,
+        "unitBasePrice": 2850,
+        "lineSubtotal": 2850
+      }
+    ],
+    "pricing": {
+      "lineSubtotal": 9630,
+      "contractDiscountRate": 0.18,
+      "contractDiscountAmount": 1733.4,
+      "subtotalAfterContractDiscount": 7896.6,
+      "bundleDiscountEligible": true,
+      "bundleDiscountRate": 0.04,
+      "bundleDiscountAmount": 315.86,
+      "subtotalAfterAllDiscounts": 7580.74,
+      "surchargeRate": 0.08,
+      "surchargeAmount": 606.46,
+      "finalTotal": 8187.2
+    },
+    "createdAt": "2026-06-18T08:06:00.555Z",
+    "expiresAt": "2026-07-18T08:06:00.555Z"
+  },
+  {
+    "id": "rfq-04c4ca4b-05b1-49ba-8da9-9ad0c5a72578",
+    "departmentId": "dept-002",
+    "departmentName": "FDNY Battalion 12",
+    "departmentState": "NY",
+    "contactName": "Deepak Dayma",
+    "lineItems": [
+      {
+        "sku": "HOSE-100-2.5",
+        "name": "100ft 2.5\" Supply Hose",
+        "category": "hoses",
+        "qty": 1,
+        "unitBasePrice": 189,
+        "lineSubtotal": 189
+      },
+      {
+        "sku": "NOZ-SHUT-BRS",
+        "name": "Brass Shutoff Nozzle",
+        "category": "nozzles",
+        "qty": 1,
+        "unitBasePrice": 99.5,
+        "lineSubtotal": 99.5
+      },
+      {
+        "sku": "SCBA-AIR-4500",
+        "name": "4500 PSI SCBA Self-Contained Pack",
+        "category": "breathing_apparatus",
+        "qty": 1,
+        "unitBasePrice": 2850,
+        "lineSubtotal": 2850
+      }
+    ],
+    "pricing": {
+      "lineSubtotal": 3138.5,
+      "contractDiscountRate": 0.18,
+      "contractDiscountAmount": 564.93,
+      "subtotalAfterContractDiscount": 2573.57,
+      "bundleDiscountEligible": true,
+      "bundleDiscountRate": 0.04,
+      "bundleDiscountAmount": 102.94,
+      "subtotalAfterAllDiscounts": 2470.63,
+      "surchargeRate": 0.08,
+      "surchargeAmount": 197.65,
+      "finalTotal": 2668.28
+    },
+    "createdAt": "2026-06-18T08:06:52.873Z",
+    "expiresAt": "2026-07-18T08:06:52.873Z"
+  }
+]
